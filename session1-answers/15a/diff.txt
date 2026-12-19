@@ -1,0 +1,17 @@
+JSON vs CSV
+
+No.  JSON                                  CSV
+---  ------------------------------------  ------------------------------------
+1.   JSON stands for JavaScript Object     CSV stands for Comma Separated
+     Notation.                             Values.
+
+2.   It stores data in key-value pairs.    It stores data in rows and columns.
+
+3.   It supports nested data.               It stores simple tabular data.
+
+4.   It uses { } and [ ] to structure data. It uses commas to separate values.
+
+5.   It is commonly used in APIs.           It is commonly used in Excel and
+                                           spreadsheets.
+
+6.   The file extension is .json.          The file extension is .csv.
